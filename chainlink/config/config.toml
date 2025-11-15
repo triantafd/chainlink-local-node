@@ -1,0 +1,18 @@
+[Log]
+Level = 'warn'
+
+[WebServer]
+AllowOrigins = '*'
+SecureCookies = false
+
+[WebServer.TLS]
+HTTPSPort = 0
+
+[[EVM]]
+ChainID = '1337'  # Besu local network chain ID
+
+[[EVM.Nodes]]
+Name = 'Besu Local'
+WSURL = 'ws://172.16.239.15:8546'
+HTTPURL = 'http://172.16.239.15:8545'
+SendOnly = false 

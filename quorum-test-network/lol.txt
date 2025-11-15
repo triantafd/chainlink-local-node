@@ -1,0 +1,14 @@
+# Create a directory for Besu data
+mkdir besu-data
+cd besu-data
+
+# Start Besu in dev mode with mining enabled and HTTP RPC
+besu --network=dev \
+  --miner-enabled \
+  --miner-coinbase=0xfe3b557e8fb62b89f4916b721be55ceb828dbd73 \
+  --rpc-http-enabled \
+  --rpc-http-api=ETH,NET,TRACE,DEBUG,ADMIN \
+  --host-allowlist="*" \
+  --rpc-http-cors-origins="all" \
+  --data-path=data \
+  --rpc-http-port=8545
